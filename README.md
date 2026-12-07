@@ -1,3 +1,7 @@
 # Demandbase Training
 
-A repository for Demandbase training materials and practice.
+This repository contains training materials and practice exercises for Demandbase.
+
+## Getting started
+
+Use this repository to organize learning notes, examples, and hands-on exercises.
